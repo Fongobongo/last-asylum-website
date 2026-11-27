@@ -7,6 +7,7 @@ export interface GiftCode {
 
 // Актуальный список от топ-игроков (перепроверен вручную).
 export const giftCodes: GiftCode[] = [
+  { code: 'LATHX26', date: '2026-11-27', active: true, note: '–' },
   { code: 'GSTAR777', date: '2026-11-18', active: true, note: '–' },
   { code: '2026LAPGP', date: '2026-11-18', active: true, note: '–' },
   { code: 'LAKIND26', date: '2026-11-10', active: true, note: '–' },
